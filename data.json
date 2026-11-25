@@ -2,12 +2,18 @@
     "accounts": [
         {
             "amount": "1000",
-            "amount_paid": 0,
+            "amount_paid": 500,
             "due_date": "2026-11-19",
             "id": "1795111283",
             "info": "",
             "name": "test1",
             "payments": [
+                {
+                    "amount": 500,
+                    "date": "2026-11-25",
+                    "desc": "test1",
+                    "type": "accept"
+                }
             ],
             "status": "pending"
         },
