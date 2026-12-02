@@ -19,7 +19,7 @@
         },
         {
             "amount": "2000",
-            "amount_paid": 300,
+            "amount_paid": -4700,
             "due_date": "2026-11-19",
             "id": "1795111292",
             "info": "",
@@ -36,6 +36,12 @@
                     "date": "2026-12-02",
                     "desc": "None",
                     "type": "accept"
+                },
+                {
+                    "amount": 5000,
+                    "date": "2026-12-02",
+                    "desc": "None",
+                    "type": "give"
                 }
             ],
             "status": "pending"
