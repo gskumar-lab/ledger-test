@@ -30,12 +30,18 @@
         },
         {
             "amount": "-1000",
-            "amount_paid": 0,
+            "amount_paid": 5000,
             "due_date": "2026-11-19",
             "id": "1795111304",
             "info": "",
             "name": "test3",
             "payments": [
+                {
+                    "amount": 5000,
+                    "date": "2026-12-02",
+                    "desc": "None",
+                    "type": "accept"
+                }
             ],
             "status": "pending"
         }
