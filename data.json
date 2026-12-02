@@ -19,7 +19,7 @@
         },
         {
             "amount": "2000",
-            "amount_paid": 100,
+            "amount_paid": 300,
             "due_date": "2026-11-19",
             "id": "1795111292",
             "info": "",
@@ -27,6 +27,12 @@
             "payments": [
                 {
                     "amount": 100,
+                    "date": "2026-12-02",
+                    "desc": "None",
+                    "type": "accept"
+                },
+                {
+                    "amount": 200,
                     "date": "2026-12-02",
                     "desc": "None",
                     "type": "accept"
