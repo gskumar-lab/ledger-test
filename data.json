@@ -18,29 +18,6 @@
             "status": "pending"
         },
         {
-            "amount": "2000",
-            "amount_paid": 300,
-            "due_date": "2026-11-19",
-            "id": "1795111292",
-            "info": "",
-            "name": "test2",
-            "payments": [
-                {
-                    "amount": 100,
-                    "date": "2026-12-02",
-                    "desc": "None",
-                    "type": "accept"
-                },
-                {
-                    "amount": 200,
-                    "date": "2026-12-02",
-                    "desc": "None",
-                    "type": "accept"
-                }
-            ],
-            "status": "pending"
-        },
-        {
             "amount": "-1000",
             "amount_paid": 3000,
             "due_date": "2026-11-19",
