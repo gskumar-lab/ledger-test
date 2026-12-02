@@ -68,6 +68,24 @@
                 }
             ],
             "status": "pending"
+        },
+        {
+            "amount": "1000",
+            "amount_paid": 0,
+            "due_date": "2026-12-02",
+            "id": "1796210715",
+            "info": "",
+            "name": "gsk",
+            "payments": [
+                {
+                    "amount": 1000,
+                    "date": "2026-12-02",
+                    "desc": "Initial balance",
+                    "initial": true,
+                    "type": "give"
+                }
+            ],
+            "status": "pending"
         }
     ]
 }
