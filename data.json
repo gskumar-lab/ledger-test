@@ -71,7 +71,7 @@
         },
         {
             "amount": "1000",
-            "amount_paid": 0,
+            "amount_paid": 500,
             "due_date": "2026-12-02",
             "id": "1796210715",
             "info": "",
@@ -83,6 +83,12 @@
                     "desc": "Initial balance",
                     "initial": true,
                     "type": "give"
+                },
+                {
+                    "amount": 500,
+                    "date": "2026-12-02",
+                    "desc": "None",
+                    "type": "accept"
                 }
             ],
             "status": "pending"
