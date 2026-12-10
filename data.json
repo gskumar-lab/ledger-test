@@ -147,6 +147,24 @@
                 }
             ],
             "status": "pending"
+        },
+        {
+            "amount": "5000",
+            "amount_paid": 0,
+            "due_date": "2026-12-10",
+            "id": "1796892028",
+            "info": "",
+            "name": "menutest",
+            "payments": [
+                {
+                    "amount": 5000,
+                    "date": "2026-12-10",
+                    "desc": "Initial balance",
+                    "initial": true,
+                    "type": "give"
+                }
+            ],
+            "status": "pending"
         }
     ]
 }
