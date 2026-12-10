@@ -19,7 +19,7 @@
         },
         {
             "amount": "-1000",
-            "amount_paid": 6000,
+            "amount_paid": 5000,
             "due_date": "2026-11-19",
             "id": "1795111304",
             "info": "",
@@ -60,6 +60,12 @@
                     "date": "2026-12-10",
                     "desc": "None",
                     "type": "accept"
+                },
+                {
+                    "amount": 1000,
+                    "date": "2026-12-10",
+                    "desc": "None",
+                    "type": "give"
                 },
                 {
                     "amount": 1000,
