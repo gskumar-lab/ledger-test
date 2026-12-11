@@ -1,5 +1,22 @@
 {
     "accounts": [
+        {
+            "created_at": "2026-12-11T03:50:56Z",
+            "due_date": "2026-12-18",
+            "entries": [
+                {
+                    "amount": 1000,
+                    "date": "2026-12-11",
+                    "desc": "Initial balance",
+                    "id": "b58e192d-6aa9-4bfc-afa6-da581bc3dfbb",
+                    "type": "lent",
+                    "updated_at": "2026-12-11T03:50:56Z"
+                }
+            ],
+            "id": "b328b4f0-23d9-4630-8bbd-26694f7ca812",
+            "name": "furkhan",
+            "updated_at": "2026-12-11T03:50:56Z"
+        }
     ],
     "version": 2
 }
