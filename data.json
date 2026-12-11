@@ -1,29 +1,6 @@
 {
     "accounts": [
         {
-            "amount": "1000",
-            "amount_paid": 1500,
-            "due_date": "2026-11-19",
-            "id": "1795111283",
-            "info": "",
-            "name": "test1",
-            "payments": [
-                {
-                    "amount": 500,
-                    "date": "2026-11-25",
-                    "desc": "test1",
-                    "type": "accept"
-                },
-                {
-                    "amount": 1000,
-                    "date": "2026-12-10",
-                    "desc": "None",
-                    "type": "accept"
-                }
-            ],
-            "status": "pending"
-        },
-        {
             "amount": "-1000",
             "amount_paid": 5000,
             "due_date": "2026-11-19",
@@ -78,24 +55,6 @@
                     "date": "2026-12-10",
                     "desc": "None",
                     "type": "give"
-                }
-            ],
-            "status": "pending"
-        },
-        {
-            "amount": "-2000",
-            "amount_paid": 0,
-            "due_date": "2026-12-10",
-            "id": "1796890939",
-            "info": "",
-            "name": "test loan",
-            "payments": [
-                {
-                    "amount": 2000,
-                    "date": "2026-12-10",
-                    "desc": "Initial balance",
-                    "initial": true,
-                    "type": "accept"
                 }
             ],
             "status": "pending"
