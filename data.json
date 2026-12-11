@@ -154,7 +154,7 @@
             "id": "8b48917f-4e67-4ffb-a3ad-a59ebee91c83",
             "name": "new",
             "created_at": "2026-12-11T07:50:32Z",
-            "updated_at": "2026-12-11T07:50:32Z",
+            "updated_at": "2026-12-11T08:24:42Z",
             "entries": [
                 {
                     "id": "2a685eda-7471-47b0-807b-70d6ebbdbf45",
@@ -163,6 +163,13 @@
                     "amount": 123.0,
                     "desc": "Opening balance",
                     "updated_at": "2026-12-11T07:50:32Z"
+                },
+                {
+                    "id": "ef5cee2f-2ec6-45c2-9490-63dadb085050",
+                    "date": "2026-12-11",
+                    "type": "got",
+                    "amount": 2000.0,
+                    "updated_at": "2026-12-11T08:24:42Z"
                 }
             ]
         }
