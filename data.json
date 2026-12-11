@@ -11,11 +11,18 @@
                     "id": "b58e192d-6aa9-4bfc-afa6-da581bc3dfbb",
                     "type": "lent",
                     "updated_at": "2026-12-11T03:50:56Z"
+                },
+                {
+                    "amount": 500,
+                    "date": "2026-12-11",
+                    "id": "3e423874-ce5d-4e33-a881-888cc26e4700",
+                    "type": "lent",
+                    "updated_at": "2026-12-11T03:52:10Z"
                 }
             ],
             "id": "b328b4f0-23d9-4630-8bbd-26694f7ca812",
             "name": "furkhan",
-            "updated_at": "2026-12-11T03:50:56Z"
+            "updated_at": "2026-12-11T03:52:10Z"
         }
     ],
     "version": 2
