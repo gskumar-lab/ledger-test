@@ -68,6 +68,22 @@
             "id": "4d58c537-1ea9-4f0a-b273-114426d8440c",
             "name": "test2",
             "updated_at": "2026-12-11T04:55:17Z"
+        },
+        {
+            "created_at": "2026-12-11T04:56:58Z",
+            "entries": [
+                {
+                    "amount": 1000,
+                    "date": "2026-12-11",
+                    "desc": "Opening balance",
+                    "id": "c3006273-daec-4197-b490-77e1ce76dfc2",
+                    "type": "gave",
+                    "updated_at": "2026-12-11T04:56:58Z"
+                }
+            ],
+            "id": "8d7dae0e-d043-4d90-8cc3-49facb71d362",
+            "name": "testsettle",
+            "updated_at": "2026-12-11T04:56:58Z"
         }
     ],
     "version": 2
