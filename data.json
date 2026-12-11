@@ -142,6 +142,22 @@
                     "updated_at": "2026-12-11T07:29:23Z"
                 }
             ]
+        },
+        {
+            "id": "8b48917f-4e67-4ffb-a3ad-a59ebee91c83",
+            "name": "new",
+            "created_at": "2026-12-11T07:50:32Z",
+            "updated_at": "2026-12-11T07:50:32Z",
+            "entries": [
+                {
+                    "id": "2a685eda-7471-47b0-807b-70d6ebbdbf45",
+                    "date": "2026-12-11",
+                    "type": "gave",
+                    "amount": 123.0,
+                    "desc": "Opening balance",
+                    "updated_at": "2026-12-11T07:50:32Z"
+                }
+            ]
         }
     ]
 }
