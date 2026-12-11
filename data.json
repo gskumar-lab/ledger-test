@@ -79,11 +79,18 @@
                     "id": "c3006273-daec-4197-b490-77e1ce76dfc2",
                     "type": "gave",
                     "updated_at": "2026-12-11T04:56:58Z"
+                },
+                {
+                    "amount": 1000,
+                    "date": "2026-12-11",
+                    "id": "5a61b3d9-64ad-45a3-8a14-f42b11437343",
+                    "type": "got",
+                    "updated_at": "2026-12-11T04:57:53Z"
                 }
             ],
             "id": "8d7dae0e-d043-4d90-8cc3-49facb71d362",
             "name": "testsettle",
-            "updated_at": "2026-12-11T04:56:58Z"
+            "updated_at": "2026-12-11T04:57:53Z"
         }
     ],
     "version": 2
