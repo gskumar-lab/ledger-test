@@ -6,7 +6,7 @@
             "name": "test",
             "due_date": "2026-12-18",
             "created_at": "2026-12-11T04:53:07Z",
-            "updated_at": "2026-12-11T07:15:26Z",
+            "updated_at": "2026-12-11T07:52:40Z",
             "entries": [
                 {
                     "id": "e51b830d-32ab-4a52-aba7-65b1b637a168",
@@ -36,6 +36,13 @@
                     "type": "gave",
                     "amount": 400.0,
                     "updated_at": "2026-12-11T07:15:26Z"
+                },
+                {
+                    "id": "15cd93b9-a148-4e5f-ad14-b09a70dbc5cd",
+                    "date": "2026-12-11",
+                    "type": "got",
+                    "amount": 400.0,
+                    "updated_at": "2026-12-11T07:52:40Z"
                 }
             ]
         },
