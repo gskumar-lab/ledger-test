@@ -56,11 +56,18 @@
                     "id": "6a33dd64-0f6f-4aeb-ac5b-3347f2eec81e",
                     "type": "lent",
                     "updated_at": "2026-12-11T04:07:08Z"
+                },
+                {
+                    "amount": 500,
+                    "date": "2026-12-11",
+                    "id": "332e4d39-e55d-4c76-a4a9-567f8f20f590",
+                    "type": "lent",
+                    "updated_at": "2026-12-11T04:07:25Z"
                 }
             ],
             "id": "171db463-ecbc-47f1-acf1-4804aa40b80b",
             "name": "test",
-            "updated_at": "2026-12-11T04:07:08Z"
+            "updated_at": "2026-12-11T04:07:25Z"
         }
     ],
     "version": 2
