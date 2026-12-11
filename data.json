@@ -44,6 +44,23 @@
             "id": "b328b4f0-23d9-4630-8bbd-26694f7ca812",
             "name": "furkhan",
             "updated_at": "2026-12-11T03:53:00Z"
+        },
+        {
+            "created_at": "2026-12-11T04:07:08Z",
+            "due_date": "2027-01-10",
+            "entries": [
+                {
+                    "amount": 1000,
+                    "date": "2026-12-11",
+                    "desc": "Initial balance",
+                    "id": "6a33dd64-0f6f-4aeb-ac5b-3347f2eec81e",
+                    "type": "lent",
+                    "updated_at": "2026-12-11T04:07:08Z"
+                }
+            ],
+            "id": "171db463-ecbc-47f1-acf1-4804aa40b80b",
+            "name": "test",
+            "updated_at": "2026-12-11T04:07:08Z"
         }
     ],
     "version": 2
