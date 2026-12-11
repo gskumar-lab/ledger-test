@@ -70,11 +70,18 @@
                     "id": "7593f084-423e-4d44-9471-e1a953be2059",
                     "type": "received",
                     "updated_at": "2026-12-11T04:08:15Z"
+                },
+                {
+                    "amount": 500,
+                    "date": "2026-12-11",
+                    "id": "ff62f617-1c4a-487b-bb3f-91ee6c8598ad",
+                    "type": "borrowed",
+                    "updated_at": "2026-12-11T04:08:37Z"
                 }
             ],
             "id": "171db463-ecbc-47f1-acf1-4804aa40b80b",
             "name": "test",
-            "updated_at": "2026-12-11T04:08:15Z"
+            "updated_at": "2026-12-11T04:08:37Z"
         }
     ],
     "version": 2
