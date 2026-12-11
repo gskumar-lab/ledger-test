@@ -1,97 +1,104 @@
 {
+    "version": 2,
     "accounts": [
         {
-            "created_at": "2026-12-11T04:53:07Z",
+            "id": "02e32401-3907-4c73-8359-4a07831b1d6a",
+            "name": "test",
             "due_date": "2026-12-18",
+            "created_at": "2026-12-11T04:53:07Z",
+            "updated_at": "2026-12-11T07:15:26Z",
             "entries": [
                 {
-                    "amount": 1000,
-                    "date": "2026-12-11",
-                    "desc": "Opening balance",
                     "id": "e51b830d-32ab-4a52-aba7-65b1b637a168",
+                    "date": "2026-12-11",
                     "type": "gave",
+                    "amount": 1000.0,
+                    "desc": "Opening balance",
                     "updated_at": "2026-12-11T04:53:07Z"
                 },
                 {
-                    "amount": 500,
-                    "date": "2026-12-11",
                     "id": "9ef32c9f-bb62-48ab-bbf1-1c2f0e386651",
+                    "date": "2026-12-11",
                     "type": "gave",
+                    "amount": 500.0,
                     "updated_at": "2026-12-11T04:53:32Z"
                 },
                 {
-                    "amount": 500,
-                    "date": "2026-12-11",
                     "id": "175dc2a5-251b-4a17-95d4-c3cd89d63bfb",
+                    "date": "2026-12-11",
                     "type": "got",
+                    "amount": 500.0,
                     "updated_at": "2026-12-11T04:53:48Z"
+                },
+                {
+                    "id": "ab1df4e1-3917-4334-b803-1b3ef9e721fc",
+                    "date": "2026-12-11",
+                    "type": "gave",
+                    "amount": 400.0,
+                    "updated_at": "2026-12-11T07:15:26Z"
                 }
-            ],
-            "id": "02e32401-3907-4c73-8359-4a07831b1d6a",
-            "name": "test",
-            "updated_at": "2026-12-11T04:53:48Z"
+            ]
         },
         {
-            "created_at": "2026-12-11T04:54:47Z",
+            "id": "4d58c537-1ea9-4f0a-b273-114426d8440c",
+            "name": "test2",
             "due_date": "2027-01-10",
+            "created_at": "2026-12-11T04:54:47Z",
+            "updated_at": "2026-12-11T04:55:17Z",
             "entries": [
                 {
-                    "amount": 1000,
-                    "date": "2026-12-11",
-                    "desc": "Opening balance",
                     "id": "25c8f98e-023b-471e-a931-98ca45a1707e",
+                    "date": "2026-12-11",
                     "type": "got",
+                    "amount": 1000.0,
+                    "desc": "Opening balance",
                     "updated_at": "2026-12-11T04:54:47Z"
                 },
                 {
-                    "amount": 500,
-                    "date": "2026-12-11",
                     "id": "ffb7fa97-b3d4-4a42-adde-9813fd523dbd",
+                    "date": "2026-12-11",
                     "type": "gave",
+                    "amount": 500.0,
                     "updated_at": "2026-12-11T04:55:03Z"
                 },
                 {
-                    "amount": 1000,
-                    "date": "2026-12-11",
                     "id": "7058e53f-0f8a-43f2-a7bc-b6f9e008b480",
+                    "date": "2026-12-11",
                     "type": "got",
+                    "amount": 1000.0,
                     "updated_at": "2026-12-11T04:55:11Z"
                 },
                 {
-                    "amount": 500,
-                    "date": "2026-12-11",
                     "id": "9ccd77df-ce9d-487b-b17d-a174fb492b88",
+                    "date": "2026-12-11",
                     "type": "gave",
+                    "amount": 500.0,
                     "updated_at": "2026-12-11T04:55:17Z"
                 }
-            ],
-            "id": "4d58c537-1ea9-4f0a-b273-114426d8440c",
-            "name": "test2",
-            "updated_at": "2026-12-11T04:55:17Z"
+            ]
         },
         {
+            "id": "8d7dae0e-d043-4d90-8cc3-49facb71d362",
+            "name": "testsettle",
             "created_at": "2026-12-11T04:56:58Z",
+            "updated_at": "2026-12-11T04:57:53Z",
             "entries": [
                 {
-                    "amount": 1000,
-                    "date": "2026-12-11",
-                    "desc": "Opening balance",
                     "id": "c3006273-daec-4197-b490-77e1ce76dfc2",
+                    "date": "2026-12-11",
                     "type": "gave",
+                    "amount": 1000.0,
+                    "desc": "Opening balance",
                     "updated_at": "2026-12-11T04:56:58Z"
                 },
                 {
-                    "amount": 1000,
-                    "date": "2026-12-11",
                     "id": "5a61b3d9-64ad-45a3-8a14-f42b11437343",
+                    "date": "2026-12-11",
                     "type": "got",
+                    "amount": 1000.0,
                     "updated_at": "2026-12-11T04:57:53Z"
                 }
-            ],
-            "id": "8d7dae0e-d043-4d90-8cc3-49facb71d362",
-            "name": "testsettle",
-            "updated_at": "2026-12-11T04:57:53Z"
+            ]
         }
-    ],
-    "version": 2
+    ]
 }
