@@ -18,11 +18,18 @@
                     "id": "9ef32c9f-bb62-48ab-bbf1-1c2f0e386651",
                     "type": "gave",
                     "updated_at": "2026-12-11T04:53:32Z"
+                },
+                {
+                    "amount": 500,
+                    "date": "2026-12-11",
+                    "id": "175dc2a5-251b-4a17-95d4-c3cd89d63bfb",
+                    "type": "got",
+                    "updated_at": "2026-12-11T04:53:48Z"
                 }
             ],
             "id": "02e32401-3907-4c73-8359-4a07831b1d6a",
             "name": "test",
-            "updated_at": "2026-12-11T04:53:32Z"
+            "updated_at": "2026-12-11T04:53:48Z"
         }
     ],
     "version": 2
