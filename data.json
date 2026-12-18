@@ -88,7 +88,7 @@
             "id": "8d7dae0e-d043-4d90-8cc3-49facb71d362",
             "name": "testsettle",
             "created_at": "2026-12-11T04:56:58Z",
-            "updated_at": "2026-12-18T07:54:07Z",
+            "updated_at": "2026-12-11T04:57:53Z",
             "entries": [
                 {
                     "id": "c3006273-daec-4197-b490-77e1ce76dfc2",
@@ -104,13 +104,6 @@
                     "type": "got",
                     "amount": 1000.0,
                     "updated_at": "2026-12-11T04:57:53Z"
-                },
-                {
-                    "id": "fb0984fb-3a25-4866-af6e-9ecce9de5e99",
-                    "date": "2026-12-18",
-                    "type": "gave",
-                    "amount": 500.0,
-                    "updated_at": "2026-12-18T07:54:07Z"
                 }
             ]
         },
